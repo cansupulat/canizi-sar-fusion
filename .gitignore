@@ -1,0 +1,7 @@
+# Python cache (__pycache__), venv ve geçici dosyaları gizler
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store

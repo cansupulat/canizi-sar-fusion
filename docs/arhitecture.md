@@ -1,0 +1,1 @@
+# Donanım pin/protokol şeması (RPi 5, IWR6843ISK, Lepton 3.5, SCD41)

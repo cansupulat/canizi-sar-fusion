@@ -1,0 +1,1 @@
+# Parça bazlı maliyet tablosu (~420 USD vs. 25.000 USD ticari rakipler)

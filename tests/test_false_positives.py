@@ -1,0 +1,1 @@
+# Tekil termal vs. 3 modlu füzyon yanlış alarm karşılaştırma testi
