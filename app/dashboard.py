@@ -12,9 +12,9 @@ from src.sensor_simulator import generate_scenario_data
 from src.fusion_engine import compute_adaptive_fusion
 from src.mesh_packet import build_lora_mesh_packet
 
-st.set_page_config(page_title="Canlıİz - Adaptif Sensör Füzyonu", layout="wide")
+st.set_page_config(page_title="Canİzi - Adaptif Sensör Füzyonu", layout="wide")
 
-st.title("Canlıİz: Adaptif Sensör Güvenilirliği Tabanlı Enkaz Altı Canlı Tespit Sistemi")
+st.title("Canİzi: Adaptif Sensör Güvenilirliği Tabanlı Enkaz Altı Canlı Tespit Sistemi")
 st.caption("LWIR Termal + 60 GHz mmWave Mikro-Hareket Radarı + NDIR CO₂ Üç Modlu Karar Destek Paneli")
 
 scenario = st.sidebar.selectbox(
